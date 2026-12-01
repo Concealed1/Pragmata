@@ -1,0 +1,21 @@
+# Pragmata configuration and secrets
+.pragmata.conf
+
+# Logs
+*.log
+.pragmata_logs/
+
+# Temporary files
+*.tmp
+
+# Backup files
+*.bak
+*~
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
